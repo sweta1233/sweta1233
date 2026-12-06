@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r'''<div align="center">
+'''<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:7c3aed&height=210&section=header&text=Sweta%20Priya&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Applied%20AI&descSize=16&descAlignY=60" width="100%" alt="Sweta Priya profile banner"/>
 
