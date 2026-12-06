@@ -1,6 +1,10 @@
-'''<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:7c3aed&height=210&section=header&text=Sweta%20Priya&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Applied%20AI&descSize=16&descAlignY=60" width="100%" alt="Sweta Priya profile banner"/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020604,40:064e3b,75:047857,100:00ff88&height=230&section=header&text=Sweta%20Priya&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20Engineer&descAlignY=60&descSize=18" width="100%"/>
+
+</div>
 
 <a href="https://github.com/sweta1233"><img src="https://img.shields.io/badge/GitHub-sweta1233-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 <a href="https://linkedin.com/in/sweta-priya-swe7"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
