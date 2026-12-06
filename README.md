@@ -213,10 +213,5 @@ I'm interested in opportunities and collaborations in **Software Engineering, Ba
 **“Build with purpose. Learn continuously. Ship thoughtfully.”**
 
 </div>
-'''
-# Correct the email badge URL text to avoid a stray space in the encoded label.
-readme = readme.replace("Email-sw etapriya", "Email-swetapriya")
-path = Path("/mnt/data/README_Sweta_Priya_Attractive.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Created {path} ({len(readme.splitlines())} lines)")
+
 
